@@ -28,15 +28,6 @@ cd housing-price-predict
 In the first terminal, run these commands from the project root. The virtual
 environment is named `.venv` (including the leading dot).
 
-**Linux or macOS**
-
-```bash
-cd app/backend
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-python app.py
-```
 
 **Windows PowerShell**
 
@@ -84,24 +75,6 @@ The model predicts using district location, housing age, rooms, bedrooms,
 population, households, median income, and ocean proximity. It was trained on
 the California Housing Prices dataset based on 1990 U.S. Census data:
 [Kaggle dataset](https://www.kaggle.com/datasets/camnugent/california-housing-prices).
-
-## Before submitting
-
-- Push the source code, this README, the notebook, dependency files, and
-  `model/best_model.joblib` to GitHub.
-- Do not include local environments or generated dependencies such as `.venv/`,
-  `node_modules/`, or `dist/`.
-- Open the GitHub repository after pushing and confirm the files are present.
-- Make sure you can explain the model inputs, prediction flow, and limitations.
-- Follow your instructor's requirements for the repository URL, report,
-  screenshots, and AI-use disclosure.
-
-## AI assistance disclosure
-
-GitHub Copilot assisted with refining this README and checking the local
-application during final preparation. This statement does not claim that
-Copilot authored the model or application code. Disclose any other AI tools or
-AI assistance used during development according to your instructor's policy.
 
 ## Useful checks
 
